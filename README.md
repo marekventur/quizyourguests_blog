@@ -1,0 +1,1 @@
+https://quizyourguests.com/blog
